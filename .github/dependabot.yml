@@ -24,7 +24,7 @@ updates:
   schedule:
     interval: weekly
     day: thursday
-    time: 07:30
+    time: '07:30'
     timezone: Etc/UTC
   open-pull-requests-limit: 5
 - package-ecosystem: npm
